@@ -2,21 +2,27 @@
 
 ## Unharmonized Subject Metadata Fields
 
+### **`Age_at_diagnosis`**
+
+### **`Ethnicity`**
+
 ### **`Cancer_predisposition_syndrome`**
 
+### **`Metastasis_location`**
+
+### **`Metastatic_status`**
+
 ### **`Pediatric_or_AYA`**
+
+### **`Original_donor_ID`**
+
+### **`Race`**
+
+### **`Sex`**
 
 ### **`Site_ID`**
 
 
-### **`Original_donor_ID`**
-### **`Age_at_diagnosis`**
-### **`Sex`**
-### **`Race`**
-### **`Ethnicity`**
-### **`Ethnicity`**
-### **`Ethnicity`**
-### **`Ethnicity`**
 
 
 
