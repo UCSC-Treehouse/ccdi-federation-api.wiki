@@ -1,0 +1,1 @@
+Descriptions of unharmonized metadata fields served by the UCSC Treehouse CCDI Federation API.
